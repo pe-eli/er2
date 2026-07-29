@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-img-element */
 import type { Metadata, Viewport } from "next";
 import { Manrope } from "next/font/google";
 import { headers } from "next/headers";
@@ -26,18 +27,18 @@ export async function generateMetadata(): Promise<Metadata> {
       type: "website",
       locale: "pt_BR",
       siteName: "Emprego Rápido",
-      images: [{ url: "/og.png", width: 1200, height: 630, alt: "Emprego Rápido - Pare de enviar currículos sem resposta" }],
+      images: [{ url: "/og-v2.png", width: 1729, height: 910, alt: "Emprego Rápido — busque emprego com estratégia" }],
     },
     twitter: {
       card: "summary_large_image",
       title: "Emprego Rápido",
       description: "Aprenda a ser notado pelos recrutadores.",
-      images: ["/og.png"],
+      images: ["/og-v2.png"],
     },
   };
 }
 
-export const viewport: Viewport = { width: "device-width", initialScale: 1, themeColor: "#1F4B3D" };
+export const viewport: Viewport = { width: "device-width", initialScale: 1, themeColor: "#0B2347" };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return <html lang="pt-BR"><body className={manrope.variable}>{children}<Script id="utmify-pixel-config" strategy="beforeInteractive">{`
