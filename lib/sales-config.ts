@@ -4,7 +4,7 @@ export const salesConfig = {
     format: "Método digital em PDF",
     pages: 40,
     promise:
-      "Um passo a passo prático para organizar sua busca, melhorar seu currículo e se apresentar com mais confiança nos processos seletivos.",
+      "Dê o primeiro passo para conquistar mais visibilidade, mais entrevistas e melhores oportunidades profissionais.",
     checkoutUrl: "https://pay.cakto.com.br/xzi9krb_1005370",
     price: 19.9,
     priceLabel: "R$ 19,90",

@@ -12,7 +12,6 @@ type IconName =
   | "clock"
   | "file"
   | "lock"
-  | "play"
   | "search"
   | "shield"
   | "spark"
@@ -27,7 +26,6 @@ function Icon({ name }: { name: IconName }) {
     clock: "◷",
     file: "CV",
     lock: "⌑",
-    play: "▶",
     search: "◎",
     shield: "◇",
     spark: "✦",
@@ -167,8 +165,7 @@ function HeroSection() {
             <Icon name="spark" /> Método prático para acelerar sua busca profissional
           </p>
           <h1 id="hero-title">
-            Pare de enviar currículos no escuro e comece a{" "}
-            <span>buscar emprego</span> <mark>com estratégia</mark>
+            Cansou de enviar currículos e continuar <span>sem resposta?</span><mark>.</mark>
           </h1>
           <p className="hero-lead">{salesConfig.product.promise}</p>
           <div className="hero-mobile-product">
@@ -195,39 +192,6 @@ function HeroSection() {
         </div>
       </div>
     </section>
-  );
-}
-
-function ProductVideo() {
-  return (
-    <Section className="video-section" id="demonstracao" labelledBy="video-title">
-      <div className="shell compact-shell">
-        <div className="section-heading centered reveal">
-          <p className="eyebrow">Conheça o material</p>
-          <h2 id="video-title">Veja como o Emprego Rápido pode ajudar você</h2>
-          <p>
-            Uma visão clara do conteúdo criado para tornar sua busca mais organizada e
-            profissional.
-          </p>
-        </div>
-        {/* Substitua este card por um <video> quando houver um arquivo real da demonstração. */}
-        <div className="video-placeholder reveal" aria-label="Prévia visual do Emprego Rápido">
-          <Image
-            src="/og.png"
-            alt="Prévia do Método Emprego Rápido em diferentes dispositivos"
-            width={1731}
-            height={909}
-            loading="lazy"
-            unoptimized
-            sizes="(max-width: 767px) 92vw, 900px"
-          />
-          <span className="play-button" aria-hidden="true">
-            <Icon name="play" />
-          </span>
-          <span className="video-note">Prévia do material</span>
-        </div>
-      </div>
-    </Section>
   );
 }
 
@@ -699,7 +663,6 @@ export function SalesPage() {
       <PromoBar />
       <main id="conteudo">
         <HeroSection />
-        <ProductVideo />
         <WhatYouReceive />
         <BonusSection />
         <Countdown />

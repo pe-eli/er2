@@ -15,7 +15,7 @@ test("renderiza a página de vendas do Emprego Rápido", async () => {
   assert.equal(response.status, 200);
   const html = await response.text();
   assert.match(html, /Emprego Rápido/);
-  assert.match(html, /Pare de enviar currículos/);
+  assert.match(html, /Cansou de enviar currículos e continuar/);
   assert.match(html, /R\$ 19,90/);
   assert.match(html, /application\/ld\+json/);
   assert.doesNotMatch(html, /codex-preview|react-loading-skeleton/);
