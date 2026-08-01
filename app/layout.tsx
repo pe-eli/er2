@@ -1,11 +1,15 @@
 /* eslint-disable @next/next/no-img-element */
 import type { Metadata, Viewport } from "next";
-import { Manrope } from "next/font/google";
+import { Roboto } from "next/font/google";
 import { headers } from "next/headers";
 import Script from "next/script";
 import "./globals.css";
 
-const manrope = Manrope({ variable: "--font-manrope", subsets: ["latin"], display: "swap" });
+const roboto = Roboto({
+  variable: "--font-roboto",
+  subsets: ["latin"],
+  display: "swap",
+});
 const META_PIXEL_ID = "27561649656861064";
 const UTMIFY_PIXEL_ID = "6a67b55a6086bf90d1cd4788";
 
@@ -41,7 +45,7 @@ export async function generateMetadata(): Promise<Metadata> {
 export const viewport: Viewport = { width: "device-width", initialScale: 1, themeColor: "#0B2347" };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="pt-BR"><body className={manrope.variable}>{children}<Script id="utmify-pixel-config" strategy="beforeInteractive">{`
+  return <html lang="pt-BR"><body className={roboto.variable}>{children}<Script id="utmify-pixel-config" strategy="beforeInteractive">{`
     window.pixelId = "${UTMIFY_PIXEL_ID}";
   `}</Script><Script id="utmify-pixel" src="https://cdn.utmify.com.br/scripts/pixel/pixel.js" strategy="afterInteractive" /><Script id="utmify-utms" src="https://cdn.utmify.com.br/scripts/utms/latest.js" strategy="afterInteractive" data-utmify-prevent-xcod-sck="" data-utmify-prevent-subids="" /><Script id="meta-pixel" strategy="afterInteractive">{`
     !function(f,b,e,v,n,t,s)

@@ -113,16 +113,17 @@ function ProductMockup({ priority = false }: { priority?: boolean }) {
         <span className="book-spine" aria-hidden="true" />
         <Image
           src="/capa.png"
-          alt="Capa do ebook Emprego Rápido, de Carolina Moura"
+          alt="Capa do Método Emprego Rápido, de Carolina Moura"
           width={628}
           height={842}
           priority={priority}
+          unoptimized
           sizes="(max-width: 767px) 62vw, 390px"
         />
       </div>
       <div className="phone" aria-hidden="true">
         <span />
-        <Image src="/assets/ebook-summary.webp" alt="" fill sizes="145px" />
+        <Image src="/assets/metodo-summary.webp" alt="" fill unoptimized sizes="145px" />
       </div>
     </div>
   );
@@ -135,7 +136,6 @@ function PromoBar() {
         timeZone: "America/Sao_Paulo",
         day: "2-digit",
         month: "long",
-        year: "numeric",
       }).format(new Date()),
     [],
   );
@@ -214,10 +214,11 @@ function ProductVideo() {
         <div className="video-placeholder reveal" aria-label="Prévia visual do Emprego Rápido">
           <Image
             src="/og.png"
-            alt="Prévia do ebook Emprego Rápido em diferentes dispositivos"
+            alt="Prévia do Método Emprego Rápido em diferentes dispositivos"
             width={1731}
             height={909}
             loading="lazy"
+            unoptimized
             sizes="(max-width: 767px) 92vw, 900px"
           />
           <span className="play-button" aria-hidden="true">
@@ -243,18 +244,19 @@ function WhatYouReceive() {
           <article className="receive-card receive-card--primary reveal">
             <div className="receive-visual">
               <Image
-                src="/assets/ebook-cover.webp"
+                src="/assets/metodo-cover.webp"
                 alt="Capa interna do guia Emprego Rápido"
                 width={800}
                 height={1000}
                 loading="lazy"
+                unoptimized
                 sizes="(max-width: 767px) 78vw, 390px"
               />
             </div>
             <div className="receive-copy">
               <span className="card-number">01</span>
               <p className="eyebrow">Conteúdo principal</p>
-              <h3>Ebook Emprego Rápido</h3>
+              <h3>Método Emprego Rápido</h3>
               <p>
                 Um guia de {salesConfig.product.pages} páginas para orientar sua jornada da
                 definição do objetivo profissional à preparação para entrevistas.
@@ -284,7 +286,7 @@ function WhatYouReceive() {
               <p className="eyebrow">Ferramentas e materiais práticos</p>
               <h3>Orientação para aplicar em cada etapa</h3>
               <p>
-                O conteúdo reúne os recursos complementares já incluídos no ebook, sem
+                O conteúdo reúne os recursos complementares já incluídos no Método, sem
                 complicar sua rotina.
               </p>
             </div>
@@ -376,7 +378,7 @@ function SocialProofBadge() {
 
 function PricingCard() {
   const included = [
-    `Ebook Emprego Rápido com ${salesConfig.product.pages} páginas`,
+    `Método Emprego Rápido com ${salesConfig.product.pages} páginas`,
     "Estratégias para currículo e ATS",
     "LinkedIn e plataformas de emprego",
     "Preparação para entrevistas",
@@ -488,6 +490,7 @@ function CreatorSection() {
             alt={`${creator.name}, ${creator.role} e criadora do Emprego Rápido`}
             fill
             loading="lazy"
+            unoptimized
             sizes="(max-width: 767px) 88vw, 430px"
           />
           <span>{creator.name}</span>

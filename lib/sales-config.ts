@@ -1,7 +1,7 @@
 export const salesConfig = {
   product: {
     name: "Emprego Rápido",
-    format: "Ebook digital em PDF",
+    format: "Método digital em PDF",
     pages: 40,
     promise:
       "Um passo a passo prático para organizar sua busca, melhorar seu currículo e se apresentar com mais confiança nos processos seletivos.",
